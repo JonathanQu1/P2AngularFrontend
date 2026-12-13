@@ -1,0 +1,17 @@
+.app-layout {
+    height: 100dvh;
+}
+
+mat-sidenav {
+    width: 250px;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    padding: 24px;
+}

@@ -1,2 +1,19 @@
-<h1>Hello World</h1>
-<router-outlet />
+<mat-sidenav-container class="app-layout">
+
+  <mat-sidenav mode="side" opened>
+      <app-sidebar></app-sidebar>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="main-container">
+
+      <app-header></app-header>
+
+      <main>
+          <router-outlet></router-outlet>
+      </main>
+
+      <app-footer></app-footer>
+
+  </mat-sidenav-content>
+
+</mat-sidenav-container>
