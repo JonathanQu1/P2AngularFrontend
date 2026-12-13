@@ -8,6 +8,10 @@ export class AuthenticationService {
         this.currentUser = null;
     }
 
+    public getCurrentUser() : User | null {
+        return this.currentUser;
+    }
+    
     public isLoggedIn() : boolean{
         return this.currentUser != null;
     }
