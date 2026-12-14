@@ -18,17 +18,18 @@ export class AuthenticationService {
     }
 
     public isLoggedIn() : boolean {
-        return this.currentUser != null;
+        return this.currentUser !== null;
     }
 
     public logIn(username : String, password : String) : void {
         if(username === this.username_secure && password === this.password_secure){
             this.currentUser = new User(username);
-            console.log("You have been successfully logged in!");
+            console.log("You successfully logged in!");
         }
     }
 
     public logOut() : void {
         this.currentUser = null;
+        console.log("You successfully logged out!");
     }
 }
