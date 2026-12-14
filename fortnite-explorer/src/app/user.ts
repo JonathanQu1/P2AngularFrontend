@@ -1,7 +1,11 @@
 class User {
-    username : String;
+    private username : String;
 
     constructor(username : String){
         this.username = username;
+    }
+
+    public getUsername() : String {
+        return this.username;
     }
 }
