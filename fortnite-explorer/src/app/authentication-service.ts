@@ -1,35 +1,33 @@
-import { Service } from '@angular/core';
+import { Service, signal } from '@angular/core';
 
 @Service()
 export class AuthenticationService {
-    private currentUser : User | null;
-
     private username_secure = '';
     private password_secure = '';
 
-    public constructor(){
-        this.currentUser = null;
+    private loggedIn = signal(false);
 
+    public constructor(){
         //FIXME: Implement demo credential initialization using environment variables or properties file
     }
 
-    public getCurrentUser() : User | null {
-        return this.currentUser;
+    public getCurrentUserName() : string | null {
+        return (this.loggedIn()) ? null : this.username_secure;
     }
 
     public isLoggedIn() : boolean {
-        return this.currentUser !== null;
+        return this.loggedIn();
     }
 
-    public logIn(username : String, password : String) : void {
+    public logIn(username : string, password : string) : void {
         if(username === this.username_secure && password === this.password_secure){
-            this.currentUser = new User(username);
+            this.loggedIn.set(true);
             console.log("You successfully logged in!");
         }
     }
 
     public logOut() : void {
-        this.currentUser = null;
+        this.loggedIn.set(false);
         console.log("You successfully logged out!");
     }
 }
