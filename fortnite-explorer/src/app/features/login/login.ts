@@ -1,6 +1,6 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormField, form } from '@angular/forms/signals';
-import { MatFormField } from '@angular/material/form-field';
+import { Router } from '@angular/router'
 import { AuthenticationService } from '../../authentication-service';
 
 @Component({
@@ -10,6 +10,7 @@ import { AuthenticationService } from '../../authentication-service';
   templateUrl: './login.html',
 })
 export class Login {
+  private router = inject(Router);
   protected authenticationService = inject(AuthenticationService);
 
   protected loginForm;
@@ -27,8 +28,7 @@ export class Login {
 
   public logIn(){
     this.authenticationService.logIn(this.loginFormP().username, this.loginFormP().password);
-    //console.log(this.loginFormP().username);
-    //console.log(this.loginFormP().password);
+    this.router.navigate(['/browse']);
   }
 }
 

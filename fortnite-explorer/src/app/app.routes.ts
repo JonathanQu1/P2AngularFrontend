@@ -9,5 +9,6 @@ export const routes: Routes = [
     {path: "login", component: Login},
     {path: "browse", component: Browse, canActivate: [authenticationGuard]},
     {path: "cosmetic-details", component: CosmeticDetails, canActivate: [authenticationGuard]},
-    {path: "loadout", component: Loadout, canActivate: [authenticationGuard]}
+    {path: "loadout", component: Loadout, canActivate: [authenticationGuard]},
+    {path: '***', redirectTo: ''}
 ];
