@@ -1,0 +1,21 @@
+.loadout-page {
+    padding: 32px;
+  }
+  
+  .loadout-header {
+    margin-bottom: 32px;
+  }
+  
+  .equipment-section + .equipment-section {
+    margin-top: 40px;
+  }
+  
+  .equipment-section h2 {
+    margin-bottom: 16px;
+  }
+  
+  .equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+  }
