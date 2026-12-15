@@ -1,0 +1,44 @@
+:host {
+    display: block;
+    height: 100%;
+  }
+  
+  .equipment-slot {
+    height: 100%;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 16px;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .slot-image {
+    width: 100%;
+    height: 180px;
+    background-color: #eeeeee;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .slot-image span {
+    font-size: 40px;
+    color: #777777;
+  }
+  
+  .equipment-slot button {
+    margin-top: auto;
+    padding: 10px 20px;
+    border: 1px solid black;
+    background-color: white;
+    cursor: pointer;
+  }
+  
+  .equipment-slot button:hover {
+    background-color: black;
+    color: white;
+  }
