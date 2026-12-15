@@ -1,1 +1,34 @@
-<p>loadout works!</p>
+<section class="loadout-page">
+    <header class="loadout-header">
+      <h1>My Loadout</h1>
+      <p>Customize and manage your equipment.</p>
+    </header>
+  
+    <section class="equipment-section">
+      <h2>Equipment</h2>
+  
+      <div class="equipment-grid">
+        @for (slot of equipmentSlots; track slot.id) {
+          <app-loadout-slot
+            [title]="slot.title"
+            [emptyMessage]="slot.emptyMessage"
+            [browseLabel]="slot.browseLabel"
+          />
+        }
+      </div>
+    </section>
+  
+    <section class="equipment-section">
+      <h2>Emotes</h2>
+  
+      <div class="equipment-grid">
+        @for (slot of emoteSlots; track slot.id) {
+          <app-loadout-slot
+            [title]="slot.title"
+            [emptyMessage]="slot.emptyMessage"
+            [browseLabel]="slot.browseLabel"
+          />
+        }
+      </div>
+    </section>
+  </section>
