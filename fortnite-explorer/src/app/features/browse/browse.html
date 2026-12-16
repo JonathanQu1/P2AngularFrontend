@@ -9,8 +9,12 @@
   <option value="legendary">Legendary</option>
 </select>
 
+@if (!items()) {
+  <p>Loading items...</p>
+} @else if (filtered().length === 0) {
+  <p>No items found. Try a different search or rarity.</p>
+}
 
-<p>Items loaded: {{ filtered().length }}</p>
 <div class="grid">
   @for (c of filtered().slice(0, 50); track c.id) {
     <a class="card" [routerLink]="['/cosmetics', c.id]" queryParamsHandling="preserve">
