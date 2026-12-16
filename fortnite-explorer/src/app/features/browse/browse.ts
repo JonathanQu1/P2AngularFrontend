@@ -2,8 +2,9 @@ import { Component, input, inject, computed } from '@angular/core';
 import { CosmeticService } from '../../core/services/cosmetic.service';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
+import { FormControl, ReactiveFormsModule } from '@angular/forms';
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, ReactiveFormsModule],
   selector: 'app-browse',
   styleUrl: './browse.css',
   templateUrl: './browse.html',
@@ -13,9 +14,15 @@ export class Browse {
   private cosmeticService = inject(CosmeticService);
   items = toSignal(this.cosmeticService.getAll());
   
+  search = new FormControl('', { nonNullable: true });
+  searchText = toSignal(this.search.valueChanges, { initialValue: '' });
+
   filtered = computed(() => {
   const all = this.items() ?? [];
   const t = this.type();
-  return t ? all.filter(c => c.typeKey === t) : all;
+  const s = this.searchText().toLowerCase();
+  return all
+    .filter(c => !t || c.typeKey === t)
+    .filter(c => c.name.toLowerCase().includes(s));
 });
 }
