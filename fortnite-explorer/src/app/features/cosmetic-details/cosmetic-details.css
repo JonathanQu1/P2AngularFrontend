@@ -1,0 +1,62 @@
+:host{
+    display: block;
+}
+
+.cosmetic-detail-page {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.back-button {
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.cosmetic-layout {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.cosmetic-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eeeeee;
+    padding: 1.5rem;
+}
+
+.cosmetic-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.type-rarity-heading {
+    margin: 0.25rem 0 0.75rem;
+    font-size: 1.0rem;
+    font-weight: bold;
+    line-height: 1.1
+}
+
+.cosmetic-heading {
+    margin: 0.25rem 0 0.75rem;
+    font-size: 2.0rem;
+    line-height: 1.1;
+}
+
+.cosmetic-description {
+    font-size: 1rem;
+    color: #555555;
+    max-width: 40rem;
+}
+
+.add-to-loadout-button {
+    background-color: #222;
+    border: none;
+    border-radius: 0;
+    color: white;
+    cursor: pointer;
+}
