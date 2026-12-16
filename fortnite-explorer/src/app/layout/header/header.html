@@ -1,1 +1,13 @@
-<p>header works!</p>
+<div>
+    @if(authenticationService.isLoggedIn()){
+        <button matFab routerLink="/login" (click)="authenticationService.logOut()"> 
+            <mat-icon>person</mat-icon> 
+            Sign Out
+        </button>
+    } @else {
+        <button matFab routerLink="/login">
+            <mat-icon>person</mat-icon> 
+            Sign In
+        </button>
+    }
+<div>
