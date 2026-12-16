@@ -1,7 +1,7 @@
 <div class="sidebar-container">
 
     <div class="logo">
-        <h1>[Insert Title]</h1>
+        <h1>Fortnite Cosmetics</h1>
     </div>
 
     <h3>DISCOVER</h3>
@@ -9,7 +9,7 @@
     <mat-action-list>
         <button mat-list-item routerLink="/browse">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>people</mat-icon>
             <span matListItemTitle>All Items</span>
         </button>
 
@@ -21,7 +21,7 @@
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'backpack' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>backpack</mat-icon>
             <span matListItemTitle>Back Blings</span>
         </button>
 
@@ -39,7 +39,7 @@
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'emote' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>chat bubble</mat-icon>
             <span matListItemTitle>Emotes</span>
         </button>
 
@@ -58,6 +58,17 @@
             <mat-icon matListItemIcon>image</mat-icon>
             <span matListItemTitle>My Loadout</span>
         </button>
+        @if(authenticationService.isLoggedIn()){
+            <button mat-list-item routerLink="/login" (click)="authenticationService.logOut()"> 
+                <mat-icon matListItemIcon>person</mat-icon> 
+                <span matListItemTitle>Sign Out</span>
+            </button>
+        } @else {
+            <button mat-list-item routerLink="/login">
+                <mat-icon matListItemIcon>person</mat-icon> 
+                <span matListItemTitle>Sign In</span>
+            </button>
+        }
     </mat-action-list>
 
 </div>
