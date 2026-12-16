@@ -1,7 +1,7 @@
 <p>Items loaded: {{ filtered().length }}</p>
 <div class="grid">
   @for (c of filtered().slice(0, 50); track c.id) {
-    <a class="card" [routerLink]="['/cosmetics', c.id]">
+    <a class="card" [routerLink]="['/cosmetics', c.id]" queryParamsHandling="preserve">
       <img [src]="c.thumbnailUrl" [alt]="c.name">
       <p>{{ c.name }}</p>
       <p>{{ c.rarityLabel }}</p>
