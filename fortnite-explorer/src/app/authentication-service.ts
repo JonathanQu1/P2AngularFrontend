@@ -19,7 +19,7 @@ export class AuthenticationService {
         return this.loggedIn();
     }
 
-    public logIn(username : string, password : string) : void {
+    public logIn(username : string | null | undefined, password : string | null | undefined) : void {
         if(username === this.username_secure && password === this.password_secure){
             this.loggedIn.set(true);
             console.log("You successfully logged in!");
