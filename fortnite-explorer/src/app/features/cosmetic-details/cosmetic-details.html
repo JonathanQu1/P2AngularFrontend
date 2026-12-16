@@ -1,1 +1,30 @@
-<p>cosmetic-details works!</p>
+<section class="cosmetic-detail-page">
+    @if (cosmetic.isLoading()){
+        <p>Cosmetic Loading!</p>
+    } @else if(notFound()){
+        <p>Cosmetic not found!</p>
+    } @else if (cosmetic.error()){
+        <p>Error loading cosmetic.</p>
+        <button (click)="cosmetic.reload()">Retry</button>
+    } @else if (cosmetic.value(); as c){
+        <h1 class="cosmetic-heading">{{ c.name }}</h1>
+        <img [src]="c.imageUrl" [alt]="c.name">
+        <p>Type: {{ c.typeLabel }}</p>
+        <p>Rarity: {{ c.rarityLabel }}</p>
+        <p>{{ c.description }}</p>
+        @if (c.setText){
+            <p>Set: {{ c.setText }}</p>
+        }
+        @if (c.seriesName){
+            <p>Series: {{ c.seriesName }}</p>
+        }
+        @if (c.introducedText){
+            <p>Introduced: {{ c.introducedText}}</p>
+        }
+        @if (c.addedDate){
+            <p>Added: {{ c.addedDate | date}}</p>
+        }
+        <button>Back</button>
+        <button>Add to Loadout</button>
+    }   
+</section>
