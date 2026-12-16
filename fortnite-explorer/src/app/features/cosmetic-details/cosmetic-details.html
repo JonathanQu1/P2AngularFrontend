@@ -29,7 +29,10 @@
                 @if (c.addedDate){
                     <p>Added: {{ c.addedDate | date}}</p>
                 }
-                <button class="add-to-loadout-button">+ Add to Loadout</button>
+                <button class="add-to-loadout-button" type="button" (click)="addToLoadout(c)">+ Add to Loadout</button>
+                @if (c.typeLabel !== "Emote"){
+                    <p class="loadout-note">One cosmetic per slot.</p>
+                }
             </div>     
         </div>
     }   
