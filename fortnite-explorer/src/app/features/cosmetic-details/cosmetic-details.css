@@ -1,0 +1,110 @@
+:host{
+    display: block;
+}
+
+.cosmetic-detail-page {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.back-button {
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.cosmetic-layout {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.cosmetic-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eeeeee;
+    padding: 1.5rem;
+}
+
+.cosmetic-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.type-rarity-heading {
+    margin: 0.25rem 0 0.75rem;
+    font-size: 1.0rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.cosmetic-heading {
+    margin: 0.25rem 0 0.75rem;
+    font-size: 2.0rem;
+    line-height: 1.1;
+}
+
+.cosmetic-description {
+    font-size: 1rem;
+    color: #555555;
+    max-width: 40rem;
+}
+
+.add-to-loadout-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background-color: #222;
+    border: none;
+    border-radius: 0;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+    min-height: 44px;
+    transition: background-color 150ms;
+    margin-top: 1rem;
+}
+
+.add-to-loadout-button:hover {
+    background-color: #444;
+}
+
+.add-to-loadout-button:active {
+    background-color: #111;
+}
+
+.loadout-note{
+    font-size:small;
+    color:#555555
+}
+
+.back-button {
+    background-color: transparent;
+    border: 2px solid #222;
+    border-radius: 0;
+    color: #222;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    min-height: 44px;
+    margin-bottom: 1rem;
+    transition: background-color 150ms, color 150ms;
+}
+
+.back-button:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+.back-button:active {
+    background-color: #111;
+    color: #fff;
+}
+
