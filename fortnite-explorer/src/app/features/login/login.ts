@@ -18,11 +18,6 @@ export class Login {
     password: new FormControl('')
   });
 
-  constructor(){
-
-  }
-
-
   public logIn(){
     this.authenticationService.logIn(this.loginForm.value.username, this.loginForm.value.password);
     this.router.navigate(['/browse']);
