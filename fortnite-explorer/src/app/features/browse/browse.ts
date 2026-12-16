@@ -17,12 +17,17 @@ export class Browse {
   search = new FormControl('', { nonNullable: true });
   searchText = toSignal(this.search.valueChanges, { initialValue: '' });
 
+  rarity = new FormControl('', { nonNullable: true });
+  rarityText = toSignal(this.rarity.valueChanges, { initialValue: '' });
+
   filtered = computed(() => {
   const all = this.items() ?? [];
   const t = this.type();
   const s = this.searchText().toLowerCase();
+  const r = this.rarityText();
   return all
     .filter(c => !t || c.typeKey === t)
-    .filter(c => c.name.toLowerCase().includes(s));
+    .filter(c => c.name.toLowerCase().includes(s))
+    .filter(c => !r || c.rarityKey === r);
 });
 }

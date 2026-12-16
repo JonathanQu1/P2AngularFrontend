@@ -1,4 +1,15 @@
 <input type="text" placeholder="Search by name" [formControl]="search">
+
+<select [formControl]="rarity">
+  <option value="">All rarities</option>
+  <option value="common">Common</option>
+  <option value="uncommon">Uncommon</option>
+  <option value="rare">Rare</option>
+  <option value="epic">Epic</option>
+  <option value="legendary">Legendary</option>
+</select>
+
+
 <p>Items loaded: {{ filtered().length }}</p>
 <div class="grid">
   @for (c of filtered().slice(0, 50); track c.id) {
