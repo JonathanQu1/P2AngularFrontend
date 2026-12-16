@@ -25,6 +25,6 @@
             <p>Added: {{ c.addedDate | date}}</p>
         }
         <button>Back</button>
-        <button>Add to Loadout</button>
+        <button type="button" (click)="addToLoadout(c)">Add to Loadout</button>
     }   
 </section>
