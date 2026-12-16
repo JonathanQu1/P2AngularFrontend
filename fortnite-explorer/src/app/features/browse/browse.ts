@@ -1,9 +1,9 @@
 import { Component, input, inject, computed } from '@angular/core';
 import { CosmeticService } from '../../core/services/cosmetic.service';
 import { toSignal } from '@angular/core/rxjs-interop';
-
+import { RouterLink } from '@angular/router';
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-browse',
   styleUrl: './browse.css',
   templateUrl: './browse.html',
