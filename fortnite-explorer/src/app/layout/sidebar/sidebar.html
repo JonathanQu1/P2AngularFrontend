@@ -53,11 +53,23 @@
     <h3>PERSONAL</h3>
 
     <mat-action-list>
-        <button mat-list-item routerLink="/loadout">
-            <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
-            <span matListItemTitle>My Loadout</span>
-        </button>
+        @if (authenticationService.isLoggedIn()) {
+            <button mat-list-item routerLink="/loadout">
+                <mat-icon matListItemIcon>image</mat-icon>
+                <span matListItemTitle>My Loadout</span>
+            </button>
+        } @else {
+            <button
+                mat-list-item
+                type="button"
+                matTooltip="You need to log in to use this feature"
+                matTooltipPosition="right"
+                #loadoutTip="matTooltip"
+                (click)="loadoutTip.toggle()">
+                <mat-icon matListItemIcon>image</mat-icon>
+                <span matListItemTitle>My Loadout</span>
+            </button>
+        }
         @if(authenticationService.isLoggedIn()){
             <button mat-list-item routerLink="/login" (click)="authenticationService.logOut()"> 
                 <mat-icon matListItemIcon>person</mat-icon> 
