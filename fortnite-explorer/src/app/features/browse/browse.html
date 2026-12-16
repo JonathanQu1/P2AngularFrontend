@@ -1,3 +1,4 @@
+<input type="text" placeholder="Search by name" [formControl]="search">
 <p>Items loaded: {{ filtered().length }}</p>
 <div class="grid">
   @for (c of filtered().slice(0, 50); track c.id) {
