@@ -33,11 +33,30 @@ export class CosmeticDetails {
   });
 
   addToLoadout(cosmetic: Cosmetic): void {
-    const slotId = this.slot();
+    const slotId = this.slot() || this.slotFor(cosmetic);
     if (!slotId) {
       return;
     }
     this.loadout.equip(slotId, cosmetic);
     this.router.navigate(['/loadout']);
+  }
+  
+  private slotFor(cosmetic: Cosmetic): string {
+    if (cosmetic.typeKey === 'emote') {
+      const emoteSlots = ['emote-1', 'emote-2', 'emote-3', 'emote-4', 
+                          'emote-5', 'emote-6', 'emote-7', 'emote-8'];
+      return emoteSlots.find((id) => !this.loadout.item(id)) ?? 'emote-1';
+    }
+  
+    if (cosmetic.typeKey === 'backpack') {
+      return 'back-bling';
+    }
+  
+    if (cosmetic.typeKey === 'outfit' || cosmetic.typeKey === 'pickaxe' 
+        || cosmetic.typeKey === 'glider' || cosmetic.typeKey === 'wrap') {
+      return cosmetic.typeKey;
+    }
+  
+    return '';
   }
 }
