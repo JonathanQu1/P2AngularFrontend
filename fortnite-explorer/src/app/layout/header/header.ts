@@ -10,6 +10,4 @@ import { AuthenticationService } from '../../authentication-service';
   styleUrl: './header.css',
   templateUrl: './header.html',
 })
-export class Header {
-  protected authenticationService = inject(AuthenticationService);
-}
+export class Header {}

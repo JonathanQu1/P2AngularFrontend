@@ -2,3 +2,7 @@
 body {
     margin: 0;
 }
+
+app-header, main, app-footer {
+    background-color: plum;
+}
