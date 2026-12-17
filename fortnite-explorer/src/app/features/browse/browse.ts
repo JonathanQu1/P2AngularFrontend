@@ -1,6 +1,6 @@
 import { Component, input, inject, computed, signal } from '@angular/core';
 import { CosmeticService } from '../../core/services/cosmetic.service';
-import { toSignal } from '@angular/core/rxjs-interop';
+import { toSignal, rxResource } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 @Component({
@@ -12,8 +12,10 @@ import { FormControl, ReactiveFormsModule } from '@angular/forms';
 export class Browse {
   type = input<string>();
   private cosmeticService = inject(CosmeticService);
-  items = toSignal(this.cosmeticService.getAll());
   
+  items = rxResource({
+  stream: () => this.cosmeticService.getAll()
+  })  
   search = new FormControl('', { nonNullable: true });
   searchText = toSignal(this.search.valueChanges, { initialValue: '' });
 
@@ -21,7 +23,7 @@ export class Browse {
   rarityText = toSignal(this.rarity.valueChanges, { initialValue: '' });
 
   filtered = computed(() => {
-  const all = this.items() ?? [];
+  const all = this.items.value() ?? [];
   const t = this.type();
   const s = this.searchText().toLowerCase();
   const r = this.rarityText();
