@@ -25,6 +25,26 @@
     border-radius: 8px;
   }
 
+  .card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .card-name,
+  .card-rarity {
+    margin: 0;
+  }
+  
+  .card-name {
+    font-weight: 700;
+  }
+  
+  .card-rarity {
+    font-size: 13px;
+    color: #b7a8e8;
+  }
+  
   .filters {
   display: flex;
   gap: 12px;

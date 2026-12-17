@@ -1,10 +1,20 @@
 .site-footer {
-    padding: 12px 24px;
-    border-top: 1px solid #3d355c;
-  }
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-top: 1px solid #3d355c;
+}
   
   p {
     margin: 0;
     color: #b7a8e8;
     font-size: 13px;
+  }
+
+  .api-link {
+    margin: 0;
+    color: #b7a8e8;
+    font-size: 13px;
+    text-decoration: none;
   }

@@ -20,8 +20,10 @@
   @for (c of filtered().slice(0, shown()); track c.id) {
       <a class="card" [routerLink]="['/cosmetics', c.id]" queryParamsHandling="preserve">
       <img [src]="c.thumbnailUrl" [alt]="c.name">
-      <p>{{ c.name }}</p>
-      <p>{{ c.rarityLabel }}</p>
+      <div class="card-text">
+        <p class="card-name">{{ c.name }}</p>
+        <p class="card-rarity">{{ c.rarityLabel }}</p>
+      </div>
     </a>
   }
 </div>
