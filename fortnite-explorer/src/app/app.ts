@@ -4,14 +4,12 @@ import { MatSidenavModule } from '@angular/material/sidenav';
 
 
 import { Sidebar } from './layout/sidebar/sidebar';
-import { Header } from './layout/header/header';
 import { Footer } from './layout/footer/footer';
 @Component({
   imports: [
     RouterOutlet,
     MatSidenavModule,
     Sidebar,
-    Header,
     Footer
   ],
   selector: 'app-root',
