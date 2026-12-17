@@ -2,19 +2,19 @@ import { Component, computed, inject, input } from '@angular/core';
 import { CosmeticService } from '../../core/services/cosmetic.service';
 import { rxResource } from '@angular/core/rxjs-interop';
 import { HttpErrorResponse } from '@angular/common/http';
-import { RouterLink } from '@angular/router';
-import { DatePipe } from '@angular/common';
+import { DatePipe, Location } from '@angular/common';
 import { Router } from '@angular/router';
 import { Cosmetic } from '../../core/models/cosmetic';
 import { LoadoutService } from '../loadout/loadout-service';
 
 @Component({
-  imports: [DatePipe, RouterLink],
+  imports: [DatePipe],
   selector: 'app-cosmetic-details',
   styleUrl: './cosmetic-details.css',
   templateUrl: './cosmetic-details.html',
 })
 export class CosmeticDetails {
+  private location = inject(Location)
   private router = inject(Router);
   private loadout = inject(LoadoutService);
   slot = input<string>();
@@ -31,6 +31,16 @@ export class CosmeticDetails {
     const error = this.cosmetic.error();
     return error instanceof HttpErrorResponse && error.status === 404;
   });
+
+  private cameFrom = !!this.router.currentNavigation()?.previousNavigation;
+
+  protected goBack() {
+    if(this.cameFrom) {
+      this.location.back();
+    } else {
+      this.router.navigateByUrl('/cosmetics');
+    }
+  }
 
   addToLoadout(cosmetic: Cosmetic): void {
     const slotId = this.slot() || this.slotFor(cosmetic);
