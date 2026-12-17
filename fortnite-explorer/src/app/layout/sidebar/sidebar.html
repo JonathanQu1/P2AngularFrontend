@@ -7,43 +7,43 @@
     <h3>DISCOVER</h3>
 
     <mat-action-list>
-        <button mat-list-item routerLink="/browse">
+        <button mat-list-item routerLink="/browse" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>grid_view</mat-icon>
             <span matListItemTitle>All Items</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'outfit' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'outfit' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>checkroom</mat-icon>
             <span matListItemTitle>Outfits</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'backpack' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'backpack' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>backpack</mat-icon>
             <span matListItemTitle>Back Blings</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'pickaxe' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'pickaxe' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>hardware</mat-icon>
             <span matListItemTitle>Pickaxes</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'glider' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'glider' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>paragliding</mat-icon>
             <span matListItemTitle>Gliders</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'emote' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'emote' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>sentiment_satisfied</mat-icon>
             <span matListItemTitle>Emotes</span>
         </button>
 
-        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'wrap' }">
+        <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'wrap' }" (click)="authenticationService.relax()">
             <!-- TODO: Replace with a custom icon of your choosing-->
             <mat-icon matListItemIcon>palette</mat-icon>
             <span matListItemTitle>Wraps</span>
@@ -76,7 +76,7 @@
                 <span matListItemTitle>Sign Out</span>
             </button>
         } @else {
-            <button mat-list-item routerLink="/login">
+            <button mat-list-item routerLink="/login" (click)="authenticationService.relax()">
                 <mat-icon matListItemIcon>person</mat-icon> 
                 <span matListItemTitle>Sign In</span>
             </button>

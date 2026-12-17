@@ -20,6 +20,8 @@ export class Login {
 
   public logIn(){
     this.authenticationService.logIn(this.loginForm.value.username, this.loginForm.value.password);
-    this.router.navigate(['/browse']);
+    if(!this.authenticationService.hasDetectedLoginFailure()){
+      this.router.navigate(['/browse']);
+    }
   }
 }

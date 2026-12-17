@@ -55,3 +55,8 @@
     color: #1a1a1a;
     cursor: pointer;
   }
+
+  p#error-message {
+    text-align: center;
+    color: red;
+  }
