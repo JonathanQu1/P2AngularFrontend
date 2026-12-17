@@ -9,7 +9,7 @@ import { Cosmetic } from '../../core/models/cosmetic';
 import { LoadoutService } from '../loadout/loadout-service';
 
 @Component({
-  imports: [DatePipe],
+  imports: [DatePipe, RouterLink],
   selector: 'app-cosmetic-details',
   styleUrl: './cosmetic-details.css',
   templateUrl: './cosmetic-details.html',
