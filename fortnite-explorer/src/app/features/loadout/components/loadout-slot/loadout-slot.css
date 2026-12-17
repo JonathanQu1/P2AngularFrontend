@@ -1,44 +1,51 @@
 :host {
-    display: block;
-    height: 100%;
-  }
-  
-  .equipment-slot {
-    height: 100%;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 16px;
-  
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-  }
-  
-  .slot-image {
-    width: 100%;
-    height: 180px;
-    background-color: #eeeeee;
-  
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .slot-image span {
-    font-size: 40px;
-    color: #777777;
-  }
-  
-  .equipment-slot button {
-    margin-top: auto;
-    padding: 10px 20px;
-    border: 1px solid black;
-    background-color: white;
-    cursor: pointer;
-  }
-  
-  .equipment-slot button:hover {
-    background-color: black;
-    color: white;
-  }
+  display: block;
+}
+
+.equipment-slot {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.equipment-slot h3,
+.equipment-slot p,
+.equipment-slot button {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.slot-image,
+.equipment-slot img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.slot-image {
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slot-image {
+  width: 100%;
+  height: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eeeeee;
+}
+
+.equipment-slot img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  display: block;
+}
