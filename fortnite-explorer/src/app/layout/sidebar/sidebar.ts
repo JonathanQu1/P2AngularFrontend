@@ -20,7 +20,7 @@ export class Sidebar {
   protected authenticationService = inject(AuthenticationService);
   private iconRegistry = inject(MatIconRegistry);
   
-  constructor(){
-    //this.iconRegistry.addSvgIcon("", "");
-  }
+constructor() {
+  this.iconRegistry.setDefaultFontSetClass('material-symbols-outlined');
+}
 }
