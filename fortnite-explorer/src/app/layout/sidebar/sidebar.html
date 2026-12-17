@@ -1,7 +1,7 @@
 <div class="sidebar-container">
 
     <div class="logo">
-        <h1>Fortnite Explorer</h1>
+        <button mat-button id="title-button" routerLink="/browse"><h1>Fortnite Explorer</h1></button>
     </div>
 
     <h3>DISCOVER</h3>
@@ -9,13 +9,13 @@
     <mat-action-list>
         <button mat-list-item routerLink="/browse">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>people</mat-icon>
+            <mat-icon matListItemIcon>public</mat-icon>
             <span matListItemTitle>All Items</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'outfit' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>school</mat-icon>
             <span matListItemTitle>Outfits</span>
         </button>
 
@@ -27,13 +27,13 @@
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'pickaxe' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>build</mat-icon>
             <span matListItemTitle>Pickaxes</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'glider' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>send</mat-icon>
             <span matListItemTitle>Gliders</span>
         </button>
 
@@ -45,7 +45,7 @@
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'wrap' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>image</mat-icon>
+            <mat-icon matListItemIcon>redeem</mat-icon>
             <span matListItemTitle>Wraps</span>
         </button>
     </mat-action-list>
@@ -55,7 +55,7 @@
     <mat-action-list>
         @if (authenticationService.isLoggedIn()) {
             <button mat-list-item routerLink="/loadout">
-                <mat-icon matListItemIcon>image</mat-icon>
+                <mat-icon matListItemIcon>work</mat-icon>
                 <span matListItemTitle>My Loadout</span>
             </button>
         } @else {
@@ -66,7 +66,7 @@
                 matTooltipPosition="right"
                 #loadoutTip="matTooltip"
                 (click)="loadoutTip.toggle()">
-                <mat-icon matListItemIcon>image</mat-icon>
+                <mat-icon matListItemIcon>work</mat-icon>
                 <span matListItemTitle>My Loadout</span>
             </button>
         }
@@ -82,5 +82,5 @@
             </button>
         }
     </mat-action-list>
-
 </div>
+<!-- REFERENCE: https://www.angularjswiki.com/angular/angular-material-icons-list-mat-icon-list -->

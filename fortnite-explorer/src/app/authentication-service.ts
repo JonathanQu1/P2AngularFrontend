@@ -2,8 +2,8 @@ import { Service, signal } from '@angular/core';
 
 @Service()
 export class AuthenticationService {
-    private username_secure = '';
-    private password_secure = '';
+    private username_secure = 'fortniteuser';
+    private password_secure = 'euyeh7HS+?lkefje';
 
     private loggedIn = signal(false);
 
