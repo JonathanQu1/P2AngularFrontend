@@ -13,6 +13,9 @@ When you press the sign in option in the sidebar, you will be navigated to the l
 ## Browsing for Cosmetics
 When you press options from All Items to Wraps, you will encounter a 2D grid library of cosmetics along with filtering options such as the search bar in the header. There you can select a cosmetic that you can read info about and/or equip to your loadout.
 
+## My Loadout
+The My Loadout page has a slot for each piece of equipment and for emotes. Choosing a slot opens the matching cosmetics. On a cosmetic's page, Add to Loadout saves that item in the slot and shows it there.
+
 ## API Integration And Cosmetic Details
 ### Endpoints
 | Purpose | Endpoint |
@@ -32,7 +35,7 @@ API responses are formatted in `cosmetic-api.ts` and converted by a mapper `toCo
 ### Details Page
 `/cosmetic/:id` opens the detail page for a cosmetic with that ID. The page shows loading, not found and failure states, and failures have a retry button. Optional rows are hidden when the data isn't present.
 ## Contributions:
-- Jonathan Qu: ??? (Project Leader)
+- Jonathan Qu: My Loadout (Project Leader)
 - Gabriel Payne: Login & Sidebar
 - Ameen Aghazadeh: ???
 - Zachary Cimorelli: API Integration and Cosmetic Details
