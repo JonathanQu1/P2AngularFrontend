@@ -1,5 +1,5 @@
 <section class="cosmetic-detail-page">
-    <button class="back-button" routerLink="/browse">Back</button>
+    <button class="back-button" (click)="goBack()">Back</button>
     @if (cosmetic.isLoading()){
         <p>Cosmetic Loading!</p>
     } @else if(notFound()){
