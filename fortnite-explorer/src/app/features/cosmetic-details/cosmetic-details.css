@@ -57,10 +57,10 @@
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background-color: #222;
+    background-color: #dff56a;
+    color: #1a1a1a;
     border: none;
     border-radius: 0;
-    color: #fff;
     cursor: pointer;
     font: inherit;
     font-weight: 700;
@@ -72,11 +72,11 @@
 }
 
 .add-to-loadout-button:hover {
-    background-color: #444;
+    background-color: #eaf89a;
 }
 
 .add-to-loadout-button:active {
-    background-color: #111;
+    background-color: #c6dc55;
 }
 
 .loadout-note{
@@ -86,9 +86,9 @@
 
 .back-button {
     background-color: transparent;
-    border: 2px solid #222;
+    border: 2px solid #6d5a9e;
+    color: #d6ccf5;
     border-radius: 0;
-    color: #222;
     cursor: pointer;
     font: inherit;
     font-weight: 700;
@@ -99,12 +99,12 @@
 }
 
 .back-button:hover {
-    background-color: #222;
-    color: #fff;
+    background-color: #2a2148;
+    color: #ffffff;
 }
 
 .back-button:active {
-    background-color: #111;
-    color: #fff;
+    background-color: #221c38;
+    color: #ffffff;
 }
 

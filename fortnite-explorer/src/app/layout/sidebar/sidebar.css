@@ -1,0 +1,54 @@
+.sidebar-container {
+    padding: 8px;
+  }
+  
+  .logo h1 {
+    margin: 12px 8px 16px;
+    font-size: 22px;
+    color: #b7a8e8;
+  }
+  
+  h3 {
+    margin: 16px 8px 4px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: #6d5a9e;
+  }
+  
+  mat-action-list {
+    padding: 0;
+  }
+  
+  button[mat-list-item] {
+    height: 36px;
+    border-radius: 18px;
+    margin: 2px 0;
+    overflow: hidden;
+    color: #ffffff;
+    --mat-list-list-item-label-text-size: 14px;
+    --mat-list-list-item-leading-icon-size: 20px;
+    --mat-list-list-item-label-text-color: #d6ccf5;
+    --mat-list-list-item-hover-label-text-color: #d6ccf5;
+    --mat-list-list-item-focus-label-text-color: #d6ccf5;
+    --mat-list-list-item-leading-icon-color: #c4b5fd;
+  }
+  
+  button[mat-list-item]:hover,
+  button.is-current {
+    background: #2a2148;
+    border: 1px solid #6d5a9e;
+    border-radius: 12px;
+  }
+  
+  button[mat-list-item]:hover::after,
+  button.is-current::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    width: 5px;
+    height: 22px;
+    transform: translateY(-50%);
+    border-radius: 4px;
+    background: #c4b5fd;
+  }

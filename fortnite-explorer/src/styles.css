@@ -4,5 +4,6 @@ body {
 }
 
 app-header, main, app-footer {
-    background-color: plum;
+    background-color: #16141f;
+    color: #f4f0ff;
 }

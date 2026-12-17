@@ -1,3 +1,57 @@
-div {
-    text-align: center;
-}
+:host {
+    display: flex;
+    min-height: 70vh;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .sign-in-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 32px;
+    background: #221c38;
+    border: 1px solid #3d355c;
+    border-radius: 16px;
+    box-shadow: none;
+  }
+  
+  h2 {
+    margin: 0 0 8px;
+    color: #ffffff;
+  }
+  
+  p {
+    margin: 0 0 24px;
+    color: #666666;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #b7a8e8;
+  }
+  
+  input {
+    border: 1px solid #4a4568;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 16px;
+    background: #16141f;
+    color: #ffffff;
+  }
+  
+  button {
+    margin-top: 20px;
+    border: none;
+    border-radius: 999px;
+    padding: 12px 16px;
+    background: #dff56a;
+    color: #1a1a1a;
+    cursor: pointer;
+  }
