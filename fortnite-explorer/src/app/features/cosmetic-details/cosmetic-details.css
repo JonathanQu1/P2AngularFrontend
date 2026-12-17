@@ -24,8 +24,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: none;
-    padding: 1.5rem;
+    background: #2a2148;
+    border: 2px solid #c4b5fd;
+    border-radius: 16px;
+    padding: 2rem;
 }
 
 .cosmetic-image img {
