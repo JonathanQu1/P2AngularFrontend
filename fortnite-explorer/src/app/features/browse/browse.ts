@@ -1,4 +1,4 @@
-import { Component, input, inject, computed } from '@angular/core';
+import { Component, input, inject, computed, signal } from '@angular/core';
 import { CosmeticService } from '../../core/services/cosmetic.service';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
@@ -30,4 +30,8 @@ export class Browse {
     .filter(c => c.name.toLowerCase().includes(s))
     .filter(c => !r || c.rarityKey === r);
 });
+  shown = signal(50);
+  loadMore() {
+    this.shown.update(x => (x+50))
+}
 }
