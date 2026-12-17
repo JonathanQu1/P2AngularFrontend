@@ -3,7 +3,7 @@
 }
 
 .equipment-slot {
-  border: 1px solid #cccccc;
+  border: 1px solid #6d5a9e;
   border-radius: 8px;
   padding: 12px 0;
   display: flex;
@@ -28,24 +28,47 @@
 }
 
 .slot-image {
-  background-color: #eeeeee;
+  background-color: #2a2148;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-}
-
-.slot-image {
+  gap: 8px;
   width: 100%;
   height: 140px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #eeeeee;
 }
+
+.slot-icon {
+  display: block;
+  margin: 0 auto;
+  color: #c4b5fd;
+}
+
+.slot-image p {
+  margin: 0;
+  color: #d6ccf5;
+  text-align: center;
+} 
 
 .equipment-slot img {
   width: 100%;
   height: 140px;
   object-fit: contain;
   display: block;
+}
+
+.equipment-slot button {
+  background: #2a2148;
+  color: #f4f0ff;
+  border: 1px solid #6d5a9e;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.equipment-slot button:hover {
+  background: #3d3260;
 }

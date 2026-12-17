@@ -9,13 +9,13 @@
     <mat-action-list>
         <button mat-list-item routerLink="/browse">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>public</mat-icon>
+            <mat-icon matListItemIcon>grid_view</mat-icon>
             <span matListItemTitle>All Items</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'outfit' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>school</mat-icon>
+            <mat-icon matListItemIcon>checkroom</mat-icon>
             <span matListItemTitle>Outfits</span>
         </button>
 
@@ -27,25 +27,25 @@
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'pickaxe' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>build</mat-icon>
+            <mat-icon matListItemIcon>hardware</mat-icon>
             <span matListItemTitle>Pickaxes</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'glider' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>send</mat-icon>
+            <mat-icon matListItemIcon>paragliding</mat-icon>
             <span matListItemTitle>Gliders</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'emote' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>chat bubble</mat-icon>
+            <mat-icon matListItemIcon>sentiment_satisfied</mat-icon>
             <span matListItemTitle>Emotes</span>
         </button>
 
         <button mat-list-item routerLink="/browse" [queryParams]="{ type: 'wrap' }">
             <!-- TODO: Replace with a custom icon of your choosing-->
-            <mat-icon matListItemIcon>redeem</mat-icon>
+            <mat-icon matListItemIcon>palette</mat-icon>
             <span matListItemTitle>Wraps</span>
         </button>
     </mat-action-list>
@@ -55,7 +55,7 @@
     <mat-action-list>
         @if (authenticationService.isLoggedIn()) {
             <button mat-list-item routerLink="/loadout">
-                <mat-icon matListItemIcon>work</mat-icon>
+                <mat-icon matListItemIcon>apparel</mat-icon>
                 <span matListItemTitle>My Loadout</span>
             </button>
         } @else {
@@ -66,7 +66,7 @@
                 matTooltipPosition="right"
                 #loadoutTip="matTooltip"
                 (click)="loadoutTip.toggle()">
-                <mat-icon matListItemIcon>work</mat-icon>
+                <mat-icon matListItemIcon>apparel</mat-icon>
                 <span matListItemTitle>My Loadout</span>
             </button>
         }

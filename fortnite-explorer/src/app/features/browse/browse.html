@@ -1,26 +1,36 @@
-<input type="text" placeholder="Search by name" [formControl]="search">
+<div class="filters">
+  <input type="text" placeholder="Search by name" [formControl]="search">
 
-<select [formControl]="rarity">
-  <option value="">All rarities</option>
-  <option value="common">Common</option>
-  <option value="uncommon">Uncommon</option>
-  <option value="rare">Rare</option>
-  <option value="epic">Epic</option>
-  <option value="legendary">Legendary</option>
-</select>
-
-@if (!items()) {
+  <select [formControl]="rarity">
+    <option value="">All rarities</option>
+    <option value="common">Common</option>
+    <option value="uncommon">Uncommon</option>
+    <option value="rare">Rare</option>
+    <option value="epic">Epic</option>
+    <option value="legendary">Legendary</option>
+  </select>
+</div>
+@if (items.isLoading()) {
   <p>Loading items...</p>
+} @else if (items.error()) {
+  <p>Couldn't load items.</p>
+  <button (click)="items.reload()">Try again</button>
 } @else if (filtered().length === 0) {
   <p>No items found. Try a different search or rarity.</p>
 }
 
 <div class="grid">
-  @for (c of filtered().slice(0, 50); track c.id) {
-    <a class="card" [routerLink]="['/cosmetics', c.id]" queryParamsHandling="preserve">
+  @for (c of filtered().slice(0, shown()); track c.id) {
+      <a class="card" [routerLink]="['/cosmetics', c.id]" queryParamsHandling="preserve">
       <img [src]="c.thumbnailUrl" [alt]="c.name">
-      <p>{{ c.name }}</p>
-      <p>{{ c.rarityLabel }}</p>
+      <div class="card-text">
+        <p class="card-name">{{ c.name }}</p>
+        <p class="card-rarity">{{ c.rarityLabel }}</p>
+      </div>
     </a>
   }
 </div>
+@if (filtered().length > shown()) {
+  <button class="load-more" (click)="loadMore()">Load more</button>
+}
+

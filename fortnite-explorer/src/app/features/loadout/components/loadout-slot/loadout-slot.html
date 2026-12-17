@@ -1,15 +1,15 @@
 <article class="equipment-slot">
     <h3>{{ title }}</h3>
-
+  
     @if (cosmetic) {
         <img [src]="cosmetic.thumbnailUrl" [alt]="cosmetic.name">
         <p>{{ cosmetic.name }}</p>
-    } @else {
+      } @else {
         <div class="slot-image">
-            <span>+</span>
+          <mat-icon class="slot-icon">{{ icon }}</mat-icon>
+          <p>{{ emptyMessage }}</p>
         </div>
-        <p>{{ emptyMessage }}</p>
-    }
+      }
 
     <button type="button" routerLink="/browse" [queryParams]="{ type: browseType, slot: slotId}">
         {{ browseLabel }}
