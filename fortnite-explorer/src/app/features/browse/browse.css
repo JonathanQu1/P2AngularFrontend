@@ -91,3 +91,25 @@ select {
     background: #3d3260;
     border-color: #c4b5fd;
   }
+  @media (min-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 50px;
+        margin-top: 32px;
+    }
+}
+
+.card {
+    align-items: center;
+    border: 1px solid #cccccc;
+    padding: 16px;
+    text-align: center;
+}
+
+.card img {
+    height: 140px;
+}
+
+.card:hover {
+    border-color: #b7a8e8;
+}
