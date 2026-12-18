@@ -31,7 +31,7 @@ The page loads the items with `rxResource`.
 - **Empty:** "No items found" when nothing matches the filters
 
 ### Cards
-Each card shows the image, name and rarity. Clicking a card opens `/cosmetics/:id`. The `type` query parameter is kept, so the details page knows which category the user came from.
+Each card shows the image, name and rarity. Clicking a card opens `/cosmetics/:id`. The `type` query parameter is kept, so the details page knows which category the user came from. The details page also allows successfully logged-in users to equip its respective card into their loadouts.
 
 ## My Loadout
 The My Loadout page has a slot for each piece of equipment and for emotes. Choosing a slot opens the matching cosmetics. On a cosmetic's page, Add to Loadout saves that item in the slot and shows it there.
